@@ -1,0 +1,14 @@
+# Build output
+obj/
+*.log
+*.lst
+*.map
+*.elf
+*.hex
+*.bin
+
+# MounRiver Studio local state
+.mrs/
+
+# Local agent state
+.workbuddy/
