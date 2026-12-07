@@ -95,3 +95,7 @@
 
 - [立创开源平台复刻工程](https://oshwhub.com/moieo/project_iqlenqzo)
 - [BLE 控制接入手册](BLE_CONTROL.md)
+
+## 开源协议
+
+本项目基于 [GPL-3.0](LICENSE) 许可证开源。
